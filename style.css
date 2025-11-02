@@ -1,0 +1,46 @@
+
+
+.about{
+    margin-top: 50px;
+}
+
+.about div{
+    margin-top: 50px;
+}
+
+.cards{
+    display: flex;
+    justify-content: space-around;
+}
+
+.card:hover{
+    cursor: pointer;
+    transform: scale(1.02);
+    transition: 0.2s;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+
+@media (max-width:320px){
+    .cards{
+        flex-direction: column;
+    }
+}
+
+@media (max-width:375px){
+    .cards{
+        flex-direction: column;
+    }
+}
+
+@media (max-width:475px){
+    .cards{
+        flex-direction: column;
+    }
+}
+
+.icons i{
+    font-size: 2em;
+    cursor: pointer;
+    margin-right: 20px;
+}

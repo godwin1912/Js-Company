@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 30px;
+        }
+        .form-container {
+            position: relative;
+            left: 37%;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 350px;
+            margin-bottom: 30px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button {
+            margin-top: 9px;
+            width: 100%;
+            padding: 10px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #upsbtn{
+            background-color: rgb(94, 24, 160);
+            color: white;
+            padding: 5px;
+            display: none;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #72b6ff;
+            color: black;
+        }
+
+        #newbtn{
+            display: inline;
+            width: fit-content;
+            padding: 5px;
+            background-color: rgb(255, 19, 117);
+            margin-right: 10px;
+        }
+
+        #newbtn2{
+            display: inline;
+            width: fit-content;
+            padding: 5px;
+            background-color: rgb(237, 45, 48);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Employee</h2>
+        <form id="studentForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" min="1" max="100" required>
+
+            <label for="gender">Gender:</label>
+            <select id="gender" required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            <label for="course">Department:</label>
+            <select id="course" required>
+                <option value="">Select Department</option>
+                <option>CSE</option>
+                <option>IT</option>
+                <option>EEE</option>
+            </select>
+
+            <label for="email">Salary:</label>
+            <input type="text" id="email" required>
+
+            <button  id="saveBtn">Save</button>
+        </form>
+    </div>
+
+    <h2>Student Details</h2>
+    <table id="mytable">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Course</th>
+            <th>Salary</th>
+            <th>Crud</th>
+        </tr>
+    </table>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
